@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Interactive Starry Canvas Background -->
+    <canvas id="stardust-canvas"></canvas>
+
+    <!-- Intro Screen with Envelope -->
+    <div id="intro-screen" class="screen active">
+        <div class="envelope-container" onclick="openEnvelope()">
+            <div class="envelope">
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-letter">
+                    <p>To my beautiful girl...</p>
+                </div>
+                <div class="heart-seal">❤️</div>
+            </div>
+            <p class="tap-text">Tap the heart to open a surprise</p>
+        </div>
+    </div>
+
+    <!-- Main Magical Dashboard -->
+    <main id="main-screen" class="screen">
+        <header class="header">
+            <h1 class="main-title">You Are My Everything ✨</h1>
+            <p class="subtitle">Tell me what you need right now...</p>
+        </header>
+
+        <div class="cards-container">
+            <div class="magic-card" onclick="showSurprise('hug')">
+                <div class="card-border"></div>
+                <div class="card-content">
+                    <span class="emoji">🧸</span>
+                    <h3>I Need a Hug</h3>
+                    <p>A warm squeeze just for you</p>
+                </div>
+            </div>
+
+            <div class="magic-card" onclick="showSurprise('stress')">
+                <div class="card-border"></div>
+                <div class="card-content">
+                    <span class="emoji">🫧</span>
+                    <h3>I'm Stressed</h3>
+                    <p>Let's pop some bubbles!</p>
+                </div>
+            </div>
+
+            <div class="magic-card" onclick="showSurprise('love')">
+                <div class="card-border"></div>
+                <div class="card-content">
+                    <span class="emoji">💌</span>
+                    <h3>Why Do You Love Me?</h3>
+                    <p>Reasons why you're perfect</p>
+                </div>
+            </div>
+
+            <div class="magic-card" onclick="showSurprise('magic')">
+                <div class="card-border"></div>
+                <div class="card-content">
+                    <span class="emoji">✨</span>
+                    <h3>Surprise Me!</h3>
+                    <p>A little piece of magic</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fullscreen Surprise Overlay -->
+        <div id="surprise-overlay" class="overlay hidden">
+            <div class="surprise-content" id="surprise-content">
+                <!-- Injected via JS -->
+            </div>
+            <button class="close-btn" id="close-overlay-btn" onclick="closeSurprise()">
+                <span>Return</span>
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
